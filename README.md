@@ -7,16 +7,6 @@ A Game Boy and Game Boy Color emulator with mobile compatibility designed for ru
 - [Game Boy emulator](https://lrusso.github.io/GameBoy/GameBoy.htm)
 - [Demo booting a sample game](https://lrusso.github.io/GameBoy/GameBoy.htm?demo)
 
-## Screenshots:
-
-![alt screenshot1](https://lrusso.github.io/GameBoy/SCREENSHOT1.jpg)
-
-![alt screenshot2](https://lrusso.github.io/GameBoy/SCREENSHOT2.jpg)
-
-![alt screenshot3](https://lrusso.github.io/GameBoy/SCREENSHOT3.jpg)
-
-![alt screenshot4](https://lrusso.github.io/GameBoy/SCREENSHOT4.jpg)
-
 ## How to use it:
 
 Examples of loading local and online files can be found [here](https://github.com/lrusso/GameBoy/blob/main/GameBoy.htm#L166-L200) and [here](https://github.com/lrusso/GameBoy/blob/main/GameBoy.htm#L231-L260).
